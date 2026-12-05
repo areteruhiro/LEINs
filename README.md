@@ -1,11 +1,13 @@
 #  LEINs
 
-## 購入方法
+## 購入方法（Patreon移行準備中）
 
-有料プランの新規購入は一括購入のみです。
+新規購入・認証を[Patreon](https://www.patreon.com/c/areteruhiro_dev)へ移行する準備を進めています。月額・年額の新規販売は行いません。
 
-- [買い切り（1,300円）](https://buy.stripe.com/3cI6oH7sE0Or2Riepd08g07)
-- [買い切り・追加操作不要（1,400円）](https://buy.polar.sh/polar_cl_dFEUHBTUWG7cmzursPZfrmJ68sf47HFVK1VT334IhCQ)
+- 購入確認・利用権登録後、LEINsアプリで購入したPatreonアカウントにログインして認証します。
+- 既存のPolar・Stripe購入者は再購入不要です。移行中は既存ライセンスキーも利用できます。
+- 価格は800円を希望していますが、Patreonの販売価格はドル建てのため調整中です。商品はまだ公開していません。
+- 「追加操作不要」の自動購入確認は提供しません。管理者による購入確認が必要です。
 
 ## 概要
 **「LINEをあなたの使い方に合わせて」** <br>
